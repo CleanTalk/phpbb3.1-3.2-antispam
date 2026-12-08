@@ -65,7 +65,6 @@ abstract class BotDetectorService
         }
 
         return sprintf("https://%s/%s", self::BD_DEFAULT_DOMAIN, self::BD_DEFAULT_SCRIPT_NAME);
-
     }
 
     /**
