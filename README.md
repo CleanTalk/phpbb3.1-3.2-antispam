@@ -17,7 +17,9 @@ If you find this project useful, please consider starring ⭐ it on GitHub — i
   * Allow guests posting without CAPTCHA.
 
 ## Privacy.
-To check submissions for spam, the extension sends the e-mail address, IP address, browser user agent, username and message text of the submitter, as well as the page address and referrer, to CleanTalk servers. SpamFireWall sends the IP address, user agent and visited addresses of blocked visitors.
+To check submissions for spam, the extension sends the e-mail address, IP address, browser user agent, username and message text of the submitter, as well as the page address and referrer, to CleanTalk servers. The request can also include selected HTTP headers (such as the preferred browser language), IP address information from proxies, the previous referrer, the browser time zone, when the page was loaded and how long it took to submit the form, the number of fields in the spam-check data, the results of JavaScript and cookie checks, and a Bot Detector event token when available.
+
+SpamFireWall sends the IP address, user agent and visited addresses of blocked visitors.
 When "Users are informed" is enabled, the extension adds a "Spam protection by CleanTalk" section to the board's Privacy Policy (`ucp.php?mode=privacy`).
 CleanTalk Privacy Policy: https://cleantalk.org/privacy
 
