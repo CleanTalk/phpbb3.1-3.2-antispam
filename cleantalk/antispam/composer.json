@@ -1,7 +1,7 @@
 {
     "name": "cleantalk/antispam",
     "type": "phpbb-extension",
-    "description": "Antispam by CleanTalk",
+    "description": "Anti-Spam by CleanTalk",
     "homepage": "https://cleantalk.org",
     "version": "6.2.0",
     "time": "2026-11-27",
@@ -32,12 +32,13 @@
         }
     },
     "extra": {
-        "display-name": "Antispam by CleanTalk",
+        "display-name": "Anti-Spam by CleanTalk",
         "soft-require": {
             "phpbb/phpbb": ">=3.3.0,<4.0.0@dev"
         },
         "version-check": {
             "host": "www.phpbb.com",
+            "ssl": true,
             "directory": "/customise/db/extension/antispam_by_cleantalk",
             "filename": "version_check"
         }

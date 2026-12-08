@@ -2,7 +2,7 @@
 
 /**
 *
-* @package phpBB Extension - Antispam by CleanTalk
+* @package phpBB Extension - Anti-Spam by CleanTalk
 * @author Сleantalk team (welcome@cleantalk.org)
 * @copyright (C) 2014 СleanTalk team (https://cleantalk.org)
 * @license GNU/GPL: http://www.gnu.org/copyleft/gpl.html
@@ -108,5 +108,5 @@ $lang = array_merge($lang, array(
     'CLEANTALK_PRIVACY_POLICY_COOKIES'          => 'Для проверки на спам устанавливаются cookie, например чтобы убедиться, что в браузере включены JavaScript и cookie.',
     'CLEANTALK_PRIVACY_POLICY_PURPOSE'          => 'Эти данные используются только для защиты конференции «%1$s» от спама. CleanTalk обрабатывает их в соответствии со своей политикой конфиденциальности:',
 
-    'CLEANTALK_REQUIREMENTS_PHP'                => '??? Antispam by CleanTalk ????????? PHP %s ??? ?????.',
+    'CLEANTALK_REQUIREMENTS_PHP'                => '??? Anti-Spam by CleanTalk ????????? PHP %s ??? ?????.',
 ));

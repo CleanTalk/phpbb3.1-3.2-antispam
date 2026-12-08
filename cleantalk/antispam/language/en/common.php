@@ -2,7 +2,7 @@
 
 /**
 *
-* @package phpBB Extension - Antispam by CleanTalk
+* @package phpBB Extension - Anti-Spam by CleanTalk
 * @author Сleantalk team (welcome@cleantalk.org)
 * @copyright (C) 2014 СleanTalk team (https://cleantalk.org)
 * @license GNU/GPL: http://www.gnu.org/copyleft/gpl.html
@@ -19,7 +19,7 @@ if (empty($lang) || !is_array($lang)) {
 }
 
 $lang = array_merge($lang, array(
-    'ACP_CLEANTALK_TITLE'                       => 'Antispam by CleanTalk',
+    'ACP_CLEANTALK_TITLE'                       => 'Anti-Spam by CleanTalk',
 
     'ACP_CLEANTALK_SETTINGS'                    => 'Spam protection settings',
     'ACP_CLEANTALK_SETTINGS_SAVED'              => 'Spam protection settings have been saved successfully!',
@@ -110,5 +110,5 @@ $lang = array_merge($lang, array(
     'CLEANTALK_PRIVACY_POLICY_COOKIES'          => 'The spam check sets cookies, for example to confirm that JavaScript and cookies are enabled in your browser.',
     'CLEANTALK_PRIVACY_POLICY_PURPOSE'          => 'This data is used only to protect “%1$s” from spam. CleanTalk processes it according to its privacy policy:',
 
-    'CLEANTALK_REQUIREMENTS_PHP'                => 'Antispam by CleanTalk requires PHP %s or newer.',
+    'CLEANTALK_REQUIREMENTS_PHP'                => 'Anti-Spam by CleanTalk requires PHP %s or newer.',
 ));
