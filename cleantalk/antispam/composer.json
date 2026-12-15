@@ -23,12 +23,25 @@
         "cleantalk/storage-handler": "*",
         "cleantalk/bot-detector-service": "*"
     },
+    "autoload": {
+        "psr-4": {
+            "Cleantalk\\Common\\Firewall\\": "vendor/cleantalk/firewall/",
+            "Cleantalk\\Common\\Dns\\": "vendor/cleantalk/dns/",
+            "Cleantalk\\Common\\Api\\": "vendor/cleantalk/api/",
+            "Cleantalk\\Common\\Cron\\": "vendor/cleantalk/cron/",
+            "Cleantalk\\Common\\RemoteCalls\\": "vendor/cleantalk/remote-calls/",
+            "Cleantalk\\Common\\StorageHandler\\": "vendor/cleantalk/storage-handler/",
+            "Cleantalk\\Common\\BotDetector\\": "vendor/cleantalk/bot-detector-service/",
+            "Cleantalk\\Common\\Mloader\\": "vendor/cleantalk/mloader/",
+            "Cleantalk\\Common\\": "vendor/cleantalk/"
+        }
+    },
     "require-dev": {
         "phpbb/epv": "dev-master"
     },
     "config": {
         "allow-plugins": {
-            "cleantalk/apbct-installer": true
+            "cleantalk/apbct-installer": false
         }
     },
     "extra": {

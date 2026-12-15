@@ -496,7 +496,16 @@ class Helper
     {
         $cidr = explode('/', $cidr);
 
-        return isset($cidr[0], $cidr[1]) && self::ipValidate($cidr[0]) && preg_match('@\d{1,2}@', $cidr[1]);
+        // The prefix must be a plain decimal number
+        if ( count($cidr) !== 2 || ! preg_match('@^\d{1,3}\z@', $cidr[1]) ) {
+            return false;
+        }
+
+        // The prefix must fit the address family
+        $ip_type = self::ipValidate($cidr[0]);
+        $max_prefix = $ip_type === 'v6' ? 128 : 32;
+
+        return $ip_type !== false && (int) $cidr[1] <= $max_prefix;
     }
 
     /**
@@ -512,7 +521,7 @@ class Helper
         // Searching for ::ffff:xx.xx.xx.xx patterns and turn it to IPv6
         if ( preg_match('/^::ffff:([0-9]{1,3}\.?){4}$/', $ip) ) {
             $ip = dechex((int)sprintf("%u", ip2long(substr($ip, 7))));
-            $ip = '0:0:0:0:0:0:' . (strlen($ip) > 4 ? substr('abcde', 0, -4) : '0') . ':' . substr($ip, -4, 4);
+            $ip = '0:0:0:0:0:0:' . (strlen($ip) > 4 ? substr($ip, 0, -4) : '0') . ':' . substr($ip, -4, 4);
             // Normalizing hextets number
         } elseif ( strpos($ip, '::') !== false ) {
             $ip = str_replace('::', str_repeat(':0', 8 - substr_count($ip, ':')) . ':', $ip);
@@ -651,9 +660,9 @@ class Helper
      * Resolve DNS to IP
      *
      * @param      $host
-     * @param bool $out
+     * @param false|string $out
      *
-     * @return bool
+     * @return false|string
      * @psalm-suppress PossiblyUnusedMethod
      */
     public static function dnsResolve($host, $out = false)
@@ -920,7 +929,7 @@ class Helper
                 $val = self::toUTF8($val, $data_codepage);
             }
             unset($val);
-        //String
+            //String
         } else {
             if ( !preg_match('//u', (string) $obj) ) {
                 if ( function_exists('mb_detect_encoding') ) {
@@ -959,7 +968,7 @@ class Helper
                 $val = self::fromUTF8($val, $data_codepage);
             }
             unset($val);
-        //String
+            //String
         } else {
             if ($data_codepage !== null && preg_match('//u', (string) $obj)) {
                 if ( function_exists('mb_convert_encoding') ) {
@@ -1014,7 +1023,9 @@ class Helper
         } elseif ( function_exists('finfo_open') ) {
             $finfo = finfo_open(FILEINFO_MIME_TYPE);
             $type = finfo_buffer($finfo, $data);
-            finfo_close($finfo);
+            if (PHP_VERSION_ID < 80000) {
+                finfo_close($finfo);
+            }
         }
 
         // @ToDo the method must return comparison result: return $type ===  mime_content_type($data)
@@ -1039,13 +1050,14 @@ class Helper
      *
      * @return array
      * @psalm-suppress PossiblyUnusedMethod
+     * @psalm-suppress PHPCompatibility.ParameterValues.RemovedProprietaryCSVEscaping.ChangedBehaviour
      */
     public static function bufferParseCsv($buffer)
     {
         $buffer = explode("\n", $buffer);
         $buffer = self::bufferTrimAndClearFromEmptyLines($buffer);
         foreach ( $buffer as &$line ) {
-            $line = str_getcsv($line, ',', '\'');
+            $line = str_getcsv($line, ',', '\'', "\\"); // DO NOT CHANGE ESCAPE PARAM
         }
 
         return $buffer;
@@ -1091,12 +1103,13 @@ class Helper
      *
      * @return array|false
      * @psalm-suppress PossiblyUnusedMethod
+     * @psalm-suppress PHPCompatibility.ParameterValues.RemovedProprietaryCSVEscaping.ChangedBehaviour
      */
     public static function bufferCsvPopLineToArray(&$csv, $map = array())
     {
         $line = trim(static::bufferCsvPopLine($csv), " \n\r\t\v\x00");
         $line = strpos($line, '\'') === 0
-            ? str_getcsv($line, ',', '\'')
+            ? str_getcsv($line, ',', '\'', '\\') // DO NOT CHANGE ESCAPE PARAM
             : explode(',', $line);
         if ( $map ) {
             $line = array_combine($map, $line);

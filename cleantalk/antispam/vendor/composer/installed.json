@@ -1,0 +1,777 @@
+{
+    "packages": [
+        {
+            "name": "cleantalk/apbct-installer",
+            "version": "1.7.0",
+            "version_normalized": "1.7.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/apbct-installer-composer-plugin.git",
+                "reference": "929a06ca08d782eb004dac2509fd72a00bbc4084"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/apbct-installer-composer-plugin/zipball/929a06ca08d782eb004dac2509fd72a00bbc4084",
+                "reference": "929a06ca08d782eb004dac2509fd72a00bbc4084",
+                "shasum": ""
+            },
+            "require": {
+                "composer-plugin-api": "*"
+            },
+            "require-dev": {
+                "composer/composer": "*"
+            },
+            "time": "2026-05-07T08:56:06+00:00",
+            "type": "composer-plugin",
+            "extra": {
+                "class": "Cleantalk\\ApbctInstaller\\Plugin"
+            },
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\ApbctInstaller\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "support@cleantalk.org"
+                }
+            ],
+            "description": "Plugin for custom installing CleanTalk lib",
+            "support": {
+                "issues": "https://github.com/CleanTalk/apbct-installer-composer-plugin/issues",
+                "source": "https://github.com/CleanTalk/apbct-installer-composer-plugin/tree/1.7.0"
+            },
+            "install-path": "../cleantalk/apbct-installer"
+        },
+        {
+            "name": "cleantalk/api",
+            "version": "1.5.0",
+            "version_normalized": "1.5.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_api.git",
+                "reference": "a98284b684b314d435083ad21f0aa39cdcb52f84"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_api/zipball/a98284b684b314d435083ad21f0aa39cdcb52f84",
+                "reference": "a98284b684b314d435083ad21f0aa39cdcb52f84",
+                "shasum": ""
+            },
+            "require": {
+                "cleantalk/http": "*",
+                "cleantalk/mloader": "*"
+            },
+            "time": "2026-12-08T07:03:24+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\Common\\Api\\": "/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "support@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk APBCT `API` class",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_api/issues",
+                "source": "https://github.com/CleanTalk/_api/tree/1.5.0"
+            },
+            "install-path": "../cleantalk/api"
+        },
+        {
+            "name": "cleantalk/bot-detector-service",
+            "version": "1.0.3",
+            "version_normalized": "1.0.3.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_bot_detector_service.git",
+                "reference": "576c0bb773fc3739a27392c955e2b1a84f51ed5c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_bot_detector_service/zipball/576c0bb773fc3739a27392c955e2b1a84f51ed5c",
+                "reference": "576c0bb773fc3739a27392c955e2b1a84f51ed5c",
+                "shasum": ""
+            },
+            "require": {
+                "cleantalk/api": "*",
+                "cleantalk/http": "*",
+                "cleantalk/mloader": "*",
+                "cleantalk/templates": "*"
+            },
+            "require-dev": {
+                "phpcompatibility/php-compatibility": "^9.3",
+                "phpunit/phpunit": "^8.5.52",
+                "squizlabs/php_codesniffer": "3.*",
+                "vimeo/psalm": "^4.8"
+            },
+            "time": "2026-12-09T10:02:01+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\Common\\BotDetectorService\\": "/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "support@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk `BotDetectorService` class - gathering the bot-detector JS-wrapper",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_bot_detector_service/issues",
+                "source": "https://github.com/CleanTalk/_bot_detector_service/tree/1.0.3"
+            },
+            "install-path": "../cleantalk/bot-detector-service"
+        },
+        {
+            "name": "cleantalk/cleaner",
+            "version": "1.2.0",
+            "version_normalized": "1.2.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_cleaner.git",
+                "reference": "940e6e8be3dfe14e07011c9e6802c63fed17d04d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_cleaner/zipball/940e6e8be3dfe14e07011c9e6802c63fed17d04d",
+                "reference": "940e6e8be3dfe14e07011c9e6802c63fed17d04d",
+                "shasum": ""
+            },
+            "time": "2026-03-20T10:49:59+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\Common\\Cleaner\\": "/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "support@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk APBCT Sanitizing/Escaping/Validating variables classes",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_cleaner/issues",
+                "source": "https://github.com/CleanTalk/_cleaner/tree/1.2.0"
+            },
+            "install-path": "../cleantalk/cleaner"
+        },
+        {
+            "name": "cleantalk/cron",
+            "version": "1.5.2",
+            "version_normalized": "1.5.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_cron.git",
+                "reference": "4161ca80c97b423424d6e306fb0ae12e97b357fc"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_cron/zipball/4161ca80c97b423424d6e306fb0ae12e97b357fc",
+                "reference": "4161ca80c97b423424d6e306fb0ae12e97b357fc",
+                "shasum": ""
+            },
+            "require": {
+                "cleantalk/mloader": "*",
+                "cleantalk/storage-handler": "*"
+            },
+            "require-dev": {
+                "phpcompatibility/php-compatibility": "^9.3",
+                "phpunit/phpunit": "^8.5.52",
+                "squizlabs/php_codesniffer": "3.*",
+                "vimeo/psalm": "^4.8"
+            },
+            "time": "2026-07-10T07:49:36+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\Common\\Cron\\": "/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "support@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk APBCT `Cron` class",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_cron/issues",
+                "source": "https://github.com/CleanTalk/_cron/tree/1.5.2"
+            },
+            "install-path": "../cleantalk/cron"
+        },
+        {
+            "name": "cleantalk/db",
+            "version": "1.9.0",
+            "version_normalized": "1.9.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_db.git",
+                "reference": "0cc8c217f0045af9f05cfdaf9eebdb1e728e3848"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_db/zipball/0cc8c217f0045af9f05cfdaf9eebdb1e728e3848",
+                "reference": "0cc8c217f0045af9f05cfdaf9eebdb1e728e3848",
+                "shasum": ""
+            },
+            "require": {
+                "cleantalk/mloader": "*",
+                "cleantalk/templates": "*"
+            },
+            "time": "2026-07-13T05:15:09+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\Common\\Db\\": "/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "plugins@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk APBCT database classes",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_db/issues",
+                "source": "https://github.com/CleanTalk/_db/tree/1.9.0"
+            },
+            "install-path": "../cleantalk/db"
+        },
+        {
+            "name": "cleantalk/dns",
+            "version": "1.2.0",
+            "version_normalized": "1.2.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_dns.git",
+                "reference": "1817b6a018f304abc0dbcd36b91c473b42aef297"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_dns/zipball/1817b6a018f304abc0dbcd36b91c473b42aef297",
+                "reference": "1817b6a018f304abc0dbcd36b91c473b42aef297",
+                "shasum": ""
+            },
+            "time": "2026-03-20T13:51:14+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\Common\\Dns\\": "/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "plugins@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk APBCT `DNS` class",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_dns/issues",
+                "source": "https://github.com/CleanTalk/_dns/tree/1.2.0"
+            },
+            "install-path": "../cleantalk/dns"
+        },
+        {
+            "name": "cleantalk/firewall",
+            "version": "1.18.2",
+            "version_normalized": "1.18.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_sfw.git",
+                "reference": "b48e909ac49547b3350ad3144f79721dfa30011c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_sfw/zipball/b48e909ac49547b3350ad3144f79721dfa30011c",
+                "reference": "b48e909ac49547b3350ad3144f79721dfa30011c",
+                "shasum": ""
+            },
+            "require": {
+                "cleantalk/api": "*",
+                "cleantalk/cleaner": "*",
+                "cleantalk/cron": "*",
+                "cleantalk/db": "*",
+                "cleantalk/dns": "*",
+                "cleantalk/helper": "*",
+                "cleantalk/localize": "*",
+                "cleantalk/mloader": "*",
+                "cleantalk/queue": "*",
+                "cleantalk/remote-calls": "*",
+                "cleantalk/storage-handler": "*",
+                "cleantalk/variables": "*"
+            },
+            "require-dev": {
+                "phpcompatibility/php-compatibility": "^9.3",
+                "phpunit/phpunit": "^8.5.52",
+                "squizlabs/php_codesniffer": "3.*",
+                "vimeo/psalm": "^4.8"
+            },
+            "time": "2026-12-09T09:44:30+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\Common\\Firewall\\": "/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "plugins@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk APBCT `SFW` classes",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_sfw/issues",
+                "source": "https://github.com/CleanTalk/_sfw/tree/1.18.2"
+            },
+            "install-path": "../cleantalk/firewall"
+        },
+        {
+            "name": "cleantalk/helper",
+            "version": "1.6.4",
+            "version_normalized": "1.6.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_helper.git",
+                "reference": "f2ad9148e8df7d90b1b0cbcd4fa0ccb9cef7197c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_helper/zipball/f2ad9148e8df7d90b1b0cbcd4fa0ccb9cef7197c",
+                "reference": "f2ad9148e8df7d90b1b0cbcd4fa0ccb9cef7197c",
+                "shasum": ""
+            },
+            "require": {
+                "cleantalk/http": "*",
+                "cleantalk/templates": "*",
+                "cleantalk/variables": "*"
+            },
+            "require-dev": {
+                "phpcompatibility/php-compatibility": "^9.3",
+                "phpunit/phpunit": "^9.6",
+                "squizlabs/php_codesniffer": "3.*",
+                "vimeo/psalm": "^4.8"
+            },
+            "time": "2026-12-09T10:26:18+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\Common\\Helper\\": "./"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "support@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk APBCT `Helper` class",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_helper/issues",
+                "source": "https://github.com/CleanTalk/_helper/tree/1.6.4"
+            },
+            "install-path": "../cleantalk/helper"
+        },
+        {
+            "name": "cleantalk/http",
+            "version": "2.0.0",
+            "version_normalized": "2.0.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/http-lib.git",
+                "reference": "22b384f1bca98f65fd719e6710d8b73f838e4631"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/http-lib/zipball/22b384f1bca98f65fd719e6710d8b73f838e4631",
+                "reference": "22b384f1bca98f65fd719e6710d8b73f838e4631",
+                "shasum": ""
+            },
+            "time": "2026-08-31T07:24:42+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\Common\\Http\\": "/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "support@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk HTTP Requests library",
+            "support": {
+                "issues": "https://github.com/CleanTalk/http-lib/issues",
+                "source": "https://github.com/CleanTalk/http-lib/tree/2.0.0"
+            },
+            "install-path": "../cleantalk/http"
+        },
+        {
+            "name": "cleantalk/localize",
+            "version": "1.0.1",
+            "version_normalized": "1.0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_localize.git",
+                "reference": "8a45a16eceb0a7777edaa922288d6539b68db7d6"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_localize/zipball/8a45a16eceb0a7777edaa922288d6539b68db7d6",
+                "reference": "8a45a16eceb0a7777edaa922288d6539b68db7d6",
+                "shasum": ""
+            },
+            "require-dev": {
+                "phpcompatibility/php-compatibility": "^9.3",
+                "phpunit/phpunit": "^7.5",
+                "squizlabs/php_codesniffer": "3.*",
+                "vimeo/psalm": "^4.8"
+            },
+            "time": "2024-08-12T18:58:13+00:00",
+            "type": "cleantalk-apbct-lib",
+            "installation-source": "dist",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "support@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk Localize classes",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_localize/issues",
+                "source": "https://github.com/CleanTalk/_localize/tree/1.0.1"
+            },
+            "install-path": "../cleantalk/localize"
+        },
+        {
+            "name": "cleantalk/mloader",
+            "version": "1.1.1",
+            "version_normalized": "1.1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_mloader.git",
+                "reference": "5aa3e43fa0d27ea2711481162a4eef22ab980192"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_mloader/zipball/5aa3e43fa0d27ea2711481162a4eef22ab980192",
+                "reference": "5aa3e43fa0d27ea2711481162a4eef22ab980192",
+                "shasum": ""
+            },
+            "time": "2026-03-20T10:55:29+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\Common\\Mloader\\": "/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "support@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk APBCT `Mloader` class",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_mloader/issues",
+                "source": "https://github.com/CleanTalk/_mloader/tree/1.1.1"
+            },
+            "install-path": "../cleantalk/mloader"
+        },
+        {
+            "name": "cleantalk/queue",
+            "version": "1.2.5",
+            "version_normalized": "1.2.5.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_queue.git",
+                "reference": "f182c0caf657e24b482bf0241f3cbd47c2c1bb6e"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_queue/zipball/f182c0caf657e24b482bf0241f3cbd47c2c1bb6e",
+                "reference": "f182c0caf657e24b482bf0241f3cbd47c2c1bb6e",
+                "shasum": ""
+            },
+            "require": {
+                "cleantalk/apbct-installer": "*",
+                "cleantalk/firewall": "*",
+                "cleantalk/mloader": "*"
+            },
+            "require-dev": {
+                "phpcompatibility/php-compatibility": "^9.3",
+                "phpunit/phpunit": "^7.5",
+                "squizlabs/php_codesniffer": "3.*",
+                "vimeo/psalm": "^4.8"
+            },
+            "time": "2023-12-26T11:24:23+00:00",
+            "type": "cleantalk-apbct-lib",
+            "installation-source": "dist",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "support@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk APBCT `Queue` class",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_queue/issues",
+                "source": "https://github.com/CleanTalk/_queue/tree/1.2.5"
+            },
+            "install-path": "../cleantalk/queue"
+        },
+        {
+            "name": "cleantalk/remote-calls",
+            "version": "1.10.0",
+            "version_normalized": "1.10.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_remote_calls.git",
+                "reference": "8e0b25056be6188f0a2ccb243cb77c496ee8dae8"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_remote_calls/zipball/8e0b25056be6188f0a2ccb243cb77c496ee8dae8",
+                "reference": "8e0b25056be6188f0a2ccb243cb77c496ee8dae8",
+                "shasum": ""
+            },
+            "require": {
+                "cleantalk/apbct-installer": "*",
+                "cleantalk/mloader": "*",
+                "cleantalk/storage-handler": "*",
+                "cleantalk/variables": "*"
+            },
+            "require-dev": {
+                "phpcompatibility/php-compatibility": "^9.3",
+                "phpunit/phpunit": "^8.5.52",
+                "squizlabs/php_codesniffer": "3.*",
+                "vimeo/psalm": "^4.8"
+            },
+            "time": "2026-08-11T06:46:23+00:00",
+            "type": "cleantalk-apbct-lib",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\Common\\RemoteCalls\\": "/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "support@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk APBCT of `RemoteCalls` family classes",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_remote_calls/issues",
+                "source": "https://github.com/CleanTalk/_remote_calls/tree/1.10.0"
+            },
+            "install-path": "../cleantalk/remote-calls"
+        },
+        {
+            "name": "cleantalk/storage-handler",
+            "version": "1.4.0",
+            "version_normalized": "1.4.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_storage-handler.git",
+                "reference": "106cf0b21309509a0c69f3ec2d1b48abef7c3dae"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_storage-handler/zipball/106cf0b21309509a0c69f3ec2d1b48abef7c3dae",
+                "reference": "106cf0b21309509a0c69f3ec2d1b48abef7c3dae",
+                "shasum": ""
+            },
+            "require": {
+                "cleantalk/apbct-installer": "*"
+            },
+            "time": "2023-10-25T15:58:06+00:00",
+            "type": "cleantalk-apbct-lib",
+            "installation-source": "dist",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "support@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk APBCT `StorageHandler` class",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_storage-handler/issues",
+                "source": "https://github.com/CleanTalk/_storage-handler/tree/1.4.0"
+            },
+            "install-path": "../cleantalk/storage-handler"
+        },
+        {
+            "name": "cleantalk/templates",
+            "version": "1.4.0",
+            "version_normalized": "1.4.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_templates.git",
+                "reference": "b385c3f92c94a542bed5fa4c81dc8c22061f69e6"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_templates/zipball/b385c3f92c94a542bed5fa4c81dc8c22061f69e6",
+                "reference": "b385c3f92c94a542bed5fa4c81dc8c22061f69e6",
+                "shasum": ""
+            },
+            "time": "2026-06-30T11:08:32+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\Common\\Templates\\": "./"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "support@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk APBCT traits",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_templates/issues",
+                "source": "https://github.com/CleanTalk/_templates/tree/1.4.0"
+            },
+            "install-path": "../cleantalk/templates"
+        },
+        {
+            "name": "cleantalk/variables",
+            "version": "1.2.2",
+            "version_normalized": "1.2.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CleanTalk/_variables.git",
+                "reference": "3e8fc6e95e44b0fb36b9175d55f43176fd311e85"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/_variables/zipball/3e8fc6e95e44b0fb36b9175d55f43176fd311e85",
+                "reference": "3e8fc6e95e44b0fb36b9175d55f43176fd311e85",
+                "shasum": ""
+            },
+            "require": {
+                "cleantalk/cleaner": "*",
+                "cleantalk/templates": "*"
+            },
+            "time": "2026-07-24T05:10:21+00:00",
+            "type": "cleantalk-apbct-lib",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\Common\\Variables\\": "/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk Team",
+                    "email": "support@cleantalk.org"
+                }
+            ],
+            "description": "CleanTalk APBCT Server Variables classes",
+            "support": {
+                "issues": "https://github.com/CleanTalk/_variables/issues",
+                "source": "https://github.com/CleanTalk/_variables/tree/1.2.2"
+            },
+            "install-path": "../cleantalk/variables"
+        }
+    ],
+    "dev": false,
+    "dev-package-names": []
+}

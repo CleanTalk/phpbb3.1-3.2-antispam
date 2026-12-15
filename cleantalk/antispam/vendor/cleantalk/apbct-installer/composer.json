@@ -1,0 +1,26 @@
+{
+  "name": "cleantalk/apbct-installer",
+  "description": "Plugin for custom installing CleanTalk lib",
+  "type": "composer-plugin",
+  "authors": [
+    {
+      "name": "CleanTalk Team",
+      "email": "support@cleantalk.org"
+    }
+  ],
+  "license": "GPL-3.0-or-later",
+  "require": {
+    "composer-plugin-api": "*"
+  },
+  "require-dev": {
+    "composer/composer": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Cleantalk\\ApbctInstaller\\": "src/"
+    }
+  },
+  "extra": {
+    "class": "Cleantalk\\ApbctInstaller\\Plugin"
+  }
+}

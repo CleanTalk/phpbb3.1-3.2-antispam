@@ -18,10 +18,8 @@ $target = $staging . '/cleantalk/antispam';
 
 // Paths relative to cleantalk/antispam
 $excluded_paths = array(
-    'vendor',
     'composer.lock',
     'cleantalk_fw_files',
-    'lib/Cleantalk/Common/Cleaner/Escape.php', //not used
 );
 
 // Names excluded at any depth
