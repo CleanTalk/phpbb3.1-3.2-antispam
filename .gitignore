@@ -6,7 +6,9 @@
 !/README.md
 !/cleantalk
 !/tests
+!/build
+/build/out/
 /tests/.phpunit.result.cache
 cleantalk/antispam/composer.lock
-cleantalk/antispam/vendor/
 cleantalk/antispam/cleantalk_fw_files
+

@@ -2,7 +2,7 @@
 
 /**
 *
-* @package phpBB Extension - Antispam by CleanTalk
+* @package phpBB Extension - Anti-Spam by CleanTalk
 * @author Сleantalk team (welcome@cleantalk.org)
 * @copyright (C) 2014 СleanTalk team (http://cleantalk.org)
 * @license GNU/GPL: http://www.gnu.org/copyleft/gpl.html

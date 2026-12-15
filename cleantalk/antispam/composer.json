@@ -1,10 +1,10 @@
 {
     "name": "cleantalk/antispam",
     "type": "phpbb-extension",
-    "description": "Antispam by CleanTalk",
+    "description": "Anti-Spam by CleanTalk",
     "homepage": "https://cleantalk.org",
-    "version": "6.1.0",
-    "time": "2017-06-07",
+    "version": "6.2.0",
+    "time": "2026-11-27",
     "license": "GPL-2.0-only",
     "authors": [
         {
@@ -23,21 +23,35 @@
         "cleantalk/storage-handler": "*",
         "cleantalk/bot-detector-service": "*"
     },
+    "autoload": {
+        "psr-4": {
+            "Cleantalk\\Common\\Firewall\\": "vendor/cleantalk/firewall/",
+            "Cleantalk\\Common\\Dns\\": "vendor/cleantalk/dns/",
+            "Cleantalk\\Common\\Api\\": "vendor/cleantalk/api/",
+            "Cleantalk\\Common\\Cron\\": "vendor/cleantalk/cron/",
+            "Cleantalk\\Common\\RemoteCalls\\": "vendor/cleantalk/remote-calls/",
+            "Cleantalk\\Common\\StorageHandler\\": "vendor/cleantalk/storage-handler/",
+            "Cleantalk\\Common\\BotDetector\\": "vendor/cleantalk/bot-detector-service/",
+            "Cleantalk\\Common\\Mloader\\": "vendor/cleantalk/mloader/",
+            "Cleantalk\\Common\\": "vendor/cleantalk/"
+        }
+    },
     "require-dev": {
         "phpbb/epv": "dev-master"
     },
     "config": {
         "allow-plugins": {
-            "cleantalk/apbct-installer": true
+            "cleantalk/apbct-installer": false
         }
     },
     "extra": {
-        "display-name": "Antispam by CleanTalk",
+        "display-name": "Anti-Spam by CleanTalk",
         "soft-require": {
-            "phpbb/phpbb": ">=3.1.0-RC2"
+            "phpbb/phpbb": ">=3.3.0,<4.0.0@dev"
         },
         "version-check": {
             "host": "www.phpbb.com",
+            "ssl": true,
             "directory": "/customise/db/extension/antispam_by_cleantalk",
             "filename": "version_check"
         }

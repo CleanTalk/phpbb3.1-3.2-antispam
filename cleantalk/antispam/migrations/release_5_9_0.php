@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @package phpBB Extension - Antispam by CleanTalk
+ * @package phpBB Extension - Anti-Spam by CleanTalk
  * @author  CleanTalk team (welcome@cleantalk.org)
  * @copyright (C) 2014 CleanTalk team (https://cleantalk.org)
  * @license GNU/GPL: http://www.gnu.org/copyleft/gpl.html
